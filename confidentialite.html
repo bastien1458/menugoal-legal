@@ -14,7 +14,7 @@
   <img class="icone" src="icone.png" alt="">
   <h1>Politique de confidentialité</h1>
   <p>MenuGo : les plats des fast-foods qui rentrent dans tes macros</p>
-  <div class="updated">Dernière mise à jour : 12 novembre 2026</div>
+  <div class="updated">Dernière mise à jour : 1er décembre 2026</div>
 </header>
 
 <div class="lede">
@@ -58,10 +58,20 @@ fichiers téléchargés par l'application.</p>
 
 <h2>Une vidéo TikTok partagée</h2>
 <p>Quand tu partages une vidéo TikTok vers MenuGo, l'application lit la page publique de
-cette vidéo (sa légende, le texte affiché à l'écran et ses sous-titres) et envoie ce texte
-à notre serveur relais, qui le transmet à l'API Claude d'Anthropic pour retrouver les
-produits commandés, dans les mêmes conditions que la photo d'une carte. Aucun compte
-TikTok n'est utilisé et rien d'autre n'est lu.</p>
+cette vidéo (sa légende, le texte affiché à l'écran et ses sous-titres) et en tire une
+dizaine d'images, réduites. Elle envoie ce texte et ces images à notre serveur relais,
+qui les transmet à l'API Claude d'Anthropic pour reconnaître et compter ce qui se mange
+dans la vidéo, dans les mêmes conditions que la photo d'une carte. Aucun compte TikTok
+n'est utilisé et rien d'autre n'est lu. La vidéo téléchargée est effacée de ton iPhone
+dès que les images sont tirées.</p>
+
+<h2>Une photo ou une vidéo de repas</h2>
+<p>Quand tu partages une photo ou une vidéo vers MenuGo (depuis Photos, par exemple),
+l'application en tire quelques images réduites et les envoie à notre serveur relais, qui
+les transmet à l'API Claude d'Anthropic pour estimer ce qu'il y a dans l'assiette. Seul ce
+que tu partages est envoyé : MenuGo n'a pas accès au reste de ta photothèque. Notre relais
+ne conserve pas ces images, et Anthropic les traite selon ses conditions commerciales,
+qui excluent leur usage pour entraîner ses modèles.</p>
 
 <h2>La localisation</h2>
 <p>Si tu l'autorises, MenuGo utilise ta position pendant que l'application est
@@ -181,6 +191,30 @@ toute question, écris-nous à l'adresse ci-dessous. Tu peux aussi saisir la CNI
 <p>MenuGo ne s'adresse pas aux enfants de moins de 13 ans et ne collecte sciemment
 aucune donnée les concernant.</p>
 
+<h2>Sur Android</h2>
+<p>La version Android suit les mêmes principes : sans compte, ton profil, tes repas et
+tes pesées restent dans l'espace privé de l'application sur ton téléphone. Ce qui
+change :</p>
+<ul>
+  <li><strong>Health Connect</strong> remplace Apple Santé. La connexion est facultative
+  et ne se fait qu'à ta demande (Profil, puis Réglages, puis Santé). Avec ton accord,
+  MenuGo écrit dans Health Connect la nutrition des repas que tu notes et tes pesées, et
+  lit ton poids pour tenir ton profil à jour. Ces données restent sur ton téléphone,
+  entre MenuGo et Health Connect : elles ne nous sont jamais envoyées, ne servent ni à
+  la publicité ni à la mesure d'audience, et ne sont ni vendues ni partagées. Tu peux
+  retirer l'accès à tout moment dans les réglages de Health Connect.</li>
+  <li><strong>La photo d'une carte</strong> est lue sur le téléphone (reconnaissance de
+  texte de Google ML Kit, modèle embarqué). Seul le texte part pour l'estimation, comme
+  sur iPhone, jamais la photo.</li>
+  <li><strong>La carte des restos</strong> affiche des fonds de carte OpenFreeMap
+  (données OpenStreetMap) : le téléchargement des tuiles indique à ce service la zone
+  affichée, pas ta position exacte.</li>
+  <li><strong>Les achats</strong> passent par Google Play : nous ne recevons ni ton
+  identité ni tes moyens de paiement. L'application lit auprès de Google Play si ton
+  abonnement est actif. La version Android n'utilise ni RevenueCat ni la mesure
+  d'audience.</li>
+</ul>
+
 <h2>Modifications</h2>
 <p>Toute évolution de cette politique sera publiée sur cette page, avec une nouvelle
 date de mise à jour.</p>
@@ -193,7 +227,8 @@ date de mise à jour.</p>
 
 <footer>
   <p><a href="./">Aide et support</a> ·
-     <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Conditions d'utilisation</a></p>
+     <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Conditions d'utilisation (iPhone)</a> ·
+     <a href="cgu.html">Conditions d'utilisation (Android)</a></p>
   <p>MenuGo</p>
 </footer>
 
